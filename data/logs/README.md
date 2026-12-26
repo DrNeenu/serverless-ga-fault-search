@@ -14,10 +14,13 @@ They are compared with the evaluation windows in `data/all_evaluations.csv` (`wi
 
 | Paper item | Data file | Section printed by `analysis/make_results.py` |
 |---|---|---|
-| Table 3 (search performance, repeated measurements) | `all_evaluations.csv` | "Table 3: search performance", "Table 3: repeated measurements" |
+| Table 3 (search performance) | `all_evaluations.csv` | "Table 3: search performance" |
+| Table 4 (repeated measurements of the best configurations) | `all_evaluations.csv` | "Table 3: repeated measurements" |
 | Convergence figure | `all_evaluations.csv` | writes `figures/convergence.pdf` |
 | Latency attribution figure | `all_evaluations.csv` | "Latency attribution" |
-| Table 5 (weights and normalisation) | `all_evaluations.csv` | "Sensitivity to weights and normalisation" |
-| Table 4 and scalability figure | `scalability.csv` | "Table 4: scalability" |
+| Table 5 and scalability figure | `scalability.csv` | "Table 4: scalability" |
 | Heatmap figure | `heatmap.csv` | "Heatmap" |
-| Table 6 (ablation) | `ablation.csv` | "Table 6: ablation" |
+| Table 6 (weights and normalisation) | `all_evaluations.csv` | "Sensitivity to weights and normalisation" |
+| Table 7 (ablation) | `ablation.csv` | "Table 6: ablation" |
+
+Table numbers in the first column are those of the paper. The last column gives the headings that the script prints.
